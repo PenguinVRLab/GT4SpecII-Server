@@ -1,0 +1,96 @@
+GT4SpecII-Server
+
+This program is free software: you can redistribute it and/or modify it under the terms of the GNU General Public
+License version 3 (see LICENSE). It is a fork of PSHome-MultiServer
+(https://github.com/GitHubProUser67/PSHome-MultiServer), GPL-3.0, at revision
+8778e985e4fbbec9ee8f29d007d256dd1df5814f.
+
+It includes changes from the Gran Turismo Bulgaria Open Source release v0.18.30 ("Backend Changes"), licensed under
+the MIT License reproduced below. Those changes are in these files (some of them were changed again later by this
+fork, under GPL-3.0):
+
+  AuxiliaryServices/HorizonService/RT.Models/Misc/NetAddress.cs
+  BackendServices/CastleLibrary/CastleLibrary.csproj
+  BackendServices/MultiServerLibrary/CustomServers/TCPServer.cs
+  BackendServices/MultiServerLibrary/Extension/TcpUdpUtils.cs
+  BackendServices/MultiServerLibrary/MultiServerLibrary.csproj
+  BackendServices/SpaceWizards.HttpListener/CustomServers/HTTPServer.cs
+  Servers/Horizon/BWPS/BWPS.cs
+  Servers/Horizon/DME/MASClient.cs
+  Servers/Horizon/DME/MPSClient.cs
+  Servers/Horizon/DME/TcpServer.cs
+  Servers/Horizon/DME/UdpServer.cs
+  Servers/Horizon/MUIS/MUIS.cs
+  Servers/Horizon/MUIS/MuisClass.cs
+  Servers/Horizon/MUM/Models/ClientObject.cs
+  Servers/Horizon/MUM/Models/GtbLobbyPolicy.cs
+  Servers/Horizon/MUM/Models/GtbRaceJoin.cs
+  Servers/Horizon/MUM/MumManager.cs
+  Servers/Horizon/NAT/NAT.cs
+  Servers/Horizon/Program.cs
+  Servers/Horizon/SERVER/GtbOnlineHistory.cs
+  Servers/Horizon/SERVER/Medius/BaseMediusComponent.cs
+  Servers/Horizon/SERVER/Medius/GtbNatEndpoint.cs
+  Servers/Horizon/SERVER/Medius/GtbSocial.cs
+  Servers/Horizon/SERVER/Medius/MAS.cs
+  Servers/Horizon/SERVER/Medius/MLS.cs
+  Servers/Horizon/SERVER/Medius/MMS.cs
+  Servers/Horizon/SERVER/Medius/MPS.cs
+  Servers/MitmDNS/Program.cs
+  Servers/SVO/Games/PS2/GT4Beta.cs
+  Servers/SVO/Program.cs
+  Servers/SVO/SVOProcessor.cs
+
+--------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 Gran Turismo Bulgaria contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+--------------------------------------------------------------------------------
+
+Third-party code that keeps its own licence inside this tree (each licence text is in the named file, or in each
+source file's own header where no file is named):
+
+- BackendServices/CastleLibrary/BouncyCastle.crypto: the Bouncy Castle C# API, MIT licence, The Legion of the Bouncy
+  Castle Inc. (LICENSE.txt there).
+- BackendServices/CastleLibrary/Lextm.BouncyCastle: Bouncy Castle privacy and authentication providers from #SNMP
+  (Lex Li, Milan Sinadinovic, Matt Zinkevicius and other contributors), MIT licence (each file's header).
+- BackendServices/CastleLibrary/FixedSsl: MIT licence, Aim2Strike (LICENSE.txt there); its Crypto folder is GPL-3.0
+  (Crypto/LICENSE).
+- BackendServices/CastleLibrary/FixedSsl/Security: the Mentalis.org Security Library, BSD licence, Copyright 2002-2005
+  The Mentalis.org Team (each file's header keeps the copyright notice, conditions and disclaimer).
+- BackendServices/CastleLibrary/ICSharpCode.SharpZipLib: SharpZipLib, MIT licence, SharpZipLib Contributors (LICENSE.txt
+  there).
+- BackendServices/CastleLibrary/S0ny/XI5: MIT licence, Aim2Strike (LICENSE.txt there).
+- BackendServices/DNSLibrary: MIT licence, Mirza Kapetanovic (LICENSE.md there); UdpClientService.cs carries Spacedog
+  Labs' MIT header.
+- BackendServices/MultiServerLibrary/ManagedMail: MIT licence, Torben Koenke (License.md there).
+- BackendServices/Prometheus: prometheus-net, MIT licence, andrasm (LICENSE there); PushStreamContentInternal.cs is
+  Apache-2.0, .NET Foundation (LICENSE-Apache-2.0.txt there).
+- BackendServices/SpaceWizards.HttpListener: .NET's HttpListener as forked by Space Wizards, MIT licence, .NET
+  Foundation and Contributors (LICENSE.TXT there).
+- BackendServices/WatsonWebserver: Watson Webserver, MIT licence (LICENSE.md there).
+- BackendServices/TechnitiumLibrary.Net.Firewall: Technitium Library, GPL-3.0, Shreyas Zare (each file's header).
+- BackendServices/PS2FloatLibrary: PCSX2 Dev Team, GPL-3.0-or-later (each file's SPDX header).
+- Servers/Horizon: Horizon, MIT licence, Daniel Gerendasy (LICENSE there).
+- Servers/Horizon/Tommunism.SoftFloat: Berkeley SoftFloat Release 3e, BSD licence, The Regents of the University of
+  California (LICENSE.txt there).
